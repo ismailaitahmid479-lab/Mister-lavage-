@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Mister Lavage Rouen",
+  "description": "Professional mobile car cleaning and detailing services at your home or workplace in Rouen and surrounding areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
